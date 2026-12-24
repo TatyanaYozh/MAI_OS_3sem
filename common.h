@@ -29,7 +29,6 @@ typedef struct AllocatorStats {
     size_t failed_alloc_ops;      /* Число отказов (OOM) */
 } AllocatorStats;
 
-/* Интерфейс оставлен совместимым с вариантом ученика */
 Allocator *createMemoryAllocator(void *realMemory, size_t memory_size,
                                  AllocatorType type);
 void *alloc(Allocator *allocator, size_t block_size);
